@@ -42,7 +42,7 @@ const IconMap: { [key: string]: any } = {
     "Flag": Flag
 };
 
-export const StudyMenu: React.FC<{ onStartTopic: (topic: string) => void }> = ({ onStartTopic }) => {
+export const StudyMenu: React.FC<{ onStartTopic?: (topic: string) => void }> = ({ onStartTopic: _onStartTopic }) => {
     const navigate = useNavigate();
     const [searchQuery, setSearchQuery] = useState("");
     const [searchResults, setSearchResults] = useState<any[]>([]);
@@ -107,21 +107,6 @@ export const StudyMenu: React.FC<{ onStartTopic: (topic: string) => void }> = ({
 
     // ... inside the component where Search is handled ...
     // When "Init" is clicked and plan is generated:
-
-    const engageMission = () => {
-        if (studyPlan.length > 0) {
-            startMission(studyPlan); // Save to local storage
-
-            // Navigate to first step
-            const firstStep = studyPlan[0];
-            const route = TOPIC_TO_ROUTE[firstStep.id];
-            if (route) {
-                navigate(route);
-            } else {
-                alert(`Mission path for ${firstStep.title} is currently charted to an unknown sector.`);
-            }
-        }
-    };
 
     // Manual Search Trigger
     const executeSearch = async () => {

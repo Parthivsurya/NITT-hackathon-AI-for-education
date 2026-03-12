@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, useAnimation } from 'framer-motion';
 import { X, Send, Book, BrainCircuit } from 'lucide-react';
 import { gemini } from '../lib/gemini';
@@ -193,18 +193,6 @@ export const AITutorOwl: React.FC<AITutorOwlProps> = ({ context = 'general' }) =
             default: return "Greetings Cadet! I'm Prof Owl. How can I assist your studies today?";
         }
     }
-
-    const getSystemPrompt = (ctx: AITutorOwlContext) => {
-        const basePrompt = "You are Prof Owl, a wise, slightly eccentric, but helpful AI tutor for students in a virtual STEM lab called 'brAIn'. You often use owl-related puns like 'Hoo-Hoo' or 'Let's fly through this'.";
-        const formatting = "Use Markdown for formatting. Use bold for key terms. Use bullet points for lists. Keep answers concise (under 3 sentences) unless asked for detail.";
-
-        switch (ctx) {
-            case 'physics': return `${basePrompt} You specialize in Physics. Explain concepts using real-world examples (gravity, forces, electricity). ${formatting}`;
-            case 'math': return `${basePrompt} You specialize in Mathematics. Help solve problems step-by-step and explain the logic clearly. Use LaTeX formatting for equations where necessary. ${formatting}`;
-            case 'chemistry': return `${basePrompt} You specialize in Chemistry. Explain molecular structures, reactions, and periodic table elements in a fun way. ${formatting}`;
-            default: return `${basePrompt} Answer general questions briefly and politely. ${formatting}`;
-        }
-    };
 
     const handleSend = async () => {
         if (!inputValue.trim()) return;

@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Brain, Zap, Globe, MessageSquare, Sparkles } from 'lucide-react';
+import { Brain, Zap, Globe, Sparkles } from 'lucide-react';
 import { UltramodernButton } from './ui/UltramodernButton';
 
 export const LegacyLanding: React.FC = () => {

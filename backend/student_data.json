@@ -91,7 +91,7 @@
   "demo_student_123": {
     "student_id": "demo_student_123",
     "mastery_scores": {
-      "vectors": 0.7669195324583715,
+      "vectors": 0.94,
       "kinematics": 0.1,
       "newtons_laws": 0.1,
       "atoms": 0.1,
@@ -122,13 +122,13 @@
     },
     "learning_style": "visual",
     "topic_exposure_counts": {
-      "vectors": 21,
+      "vectors": 27,
       "kinematics": 0,
       "newtons_laws": 0,
       "atoms": 0,
       "algebra": 0
     },
-    "last_active": "2026-02-02 10:02:42.811552",
+    "last_active": "2026-02-02 14:06:26.536915",
     "history": [
       {
         "student_id": "demo_student_123",
@@ -318,15 +318,69 @@
         "time_spent_ms": 2902,
         "confidence_score": 3,
         "timestamp": "2026-02-02 04:32:42.804000+00:00"
+      },
+      {
+        "student_id": "demo_student_123",
+        "topic_id": "vectors",
+        "question_id": "1",
+        "is_correct": false,
+        "time_spent_ms": 7601,
+        "confidence_score": 3,
+        "timestamp": "2026-02-02 08:09:58.283000+00:00"
+      },
+      {
+        "student_id": "demo_student_123",
+        "topic_id": "vectors",
+        "question_id": "2",
+        "is_correct": true,
+        "time_spent_ms": 966,
+        "confidence_score": 3,
+        "timestamp": "2026-02-02 08:10:00.282000+00:00"
+      },
+      {
+        "student_id": "demo_student_123",
+        "topic_id": "vectors",
+        "question_id": "3",
+        "is_correct": false,
+        "time_spent_ms": 1172,
+        "confidence_score": 3,
+        "timestamp": "2026-02-02 08:10:02.122000+00:00"
+      },
+      {
+        "student_id": "demo_student_123",
+        "topic_id": "vectors",
+        "question_id": "1",
+        "is_correct": true,
+        "time_spent_ms": 4489,
+        "confidence_score": 3,
+        "timestamp": "2026-02-02 08:36:20.160000+00:00"
+      },
+      {
+        "student_id": "demo_student_123",
+        "topic_id": "vectors",
+        "question_id": "2",
+        "is_correct": true,
+        "time_spent_ms": 1631,
+        "confidence_score": 3,
+        "timestamp": "2026-02-02 08:36:23.401000+00:00"
+      },
+      {
+        "student_id": "demo_student_123",
+        "topic_id": "vectors",
+        "question_id": "3",
+        "is_correct": false,
+        "time_spent_ms": 1864,
+        "confidence_score": 3,
+        "timestamp": "2026-02-02 08:36:26.534000+00:00"
       }
     ],
     "srs_data": {
       "vectors": {
-        "interval": 6,
-        "repetitions": 2,
+        "interval": 1,
+        "repetitions": 0,
         "easiness_factor": 1.3,
-        "next_review": "2026-02-08T10:02:42.811256",
-        "last_quality": 4
+        "next_review": "2026-02-03T14:06:26.536868",
+        "last_quality": 2
       }
     }
   },

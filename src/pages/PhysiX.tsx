@@ -104,11 +104,18 @@ export const PhysiX: React.FC = () => {
                         <div className="p-1">
                             {/* Reusing QuizInterface but mocking a specific question */}
                             <QuizInterface
-                                topicId="gravitation"
+                                questions={[{
+                                    id: 1,
+                                    text: "What is Newton's Law of Universal Gravitation?",
+                                    options: ["F = G*(m1*m2)/r^2", "F = ma", "E = mc^2", "V = IR"],
+                                    correctAnswer: 0,
+                                    explanation: "Newton's law states that every particle attracts every other particle with a force directly proportional to the product of their masses."
+                                }]}
                                 onComplete={() => {
                                     alert(`Field Check Complete! Efficiency verified.`);
                                     setShowPopQuiz(false);
                                 }}
+                                onClose={() => setShowPopQuiz(false)}
                             />
                         </div>
                     </div>

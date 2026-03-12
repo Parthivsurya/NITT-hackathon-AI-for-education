@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, CheckCircle, XCircle, Clock, BrainCircuit, Trophy } from 'lucide-react';
+import { ArrowRight, CheckCircle, XCircle, BrainCircuit, Trophy } from 'lucide-react';
 import { UltramodernButton } from './ui/UltramodernButton';
 
 export interface Question {
